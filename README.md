@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Regina 📊✨
+# Hi there! 👋 I'm Regina 📊✨#28號
 
 > **Data Analyst × Data Engineer** 
 > 專注於將複雜的數據轉化為真正能落地、有價值的商業決策與財經洞察！📈💡
